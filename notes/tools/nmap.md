@@ -27,7 +27,9 @@ awk '/^Host: .*Status: Up/ { ip=$2 } /^Host: .*Ports:/ { for (i=1; i<=NF; i++) i
 
 Instead of ```-T4``` you can put ```--min-rate 10000```.
 
-```--min-rate 10000``` is a good start for maximum speed, going faster should produce false positives and not detect true positives.
+```--min-rate 10000``` is a good maximum speed, going faster should produce false positives and not detect true positives.
+
+```--script-timeout 60s``` can be used to halt the script executions after 60 seconds, good for when the scripts get stuck
 
 ----------
 
